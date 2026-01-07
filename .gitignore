@@ -51,6 +51,7 @@ yarn-error.log
 !.vscode/launch.json
 !.vscode/extensions.json
 .history/*
+/.vscode
 
 
 # Miscellaneous
@@ -68,3 +69,15 @@ testem.log
 # System files
 .DS_Store
 Thumbs.db
+
+# android & ios
+/android
+/ios
+
+# defer-pages
+/src/app/home-defer
+
+# Environment files and secrets
+.env
+.env.local
+/src/environments/environment.ts
